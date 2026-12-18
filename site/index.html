@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dr. Aishwarya Gupta — Senior AI/ML &amp; GenAI Engineer</title>
+  <meta name="description" content="AI engineering and research by Dr. Aishwarya Gupta. Explore enterprise AI agents, multilingual speech recognition, speaker diarization and peer-reviewed research.">
+  <meta name="theme-color" content="#faf9f4">
+  <meta property="og:title" content="Dr. Aishwarya Gupta — AI Engineer &amp; Researcher">
+  <meta property="og:description" content="From overlapping voices to enterprise AI agents. Selected engineering projects, research and publications.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="fonts/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a href="#about" class="logo" aria-label="Dr. Aishwarya Gupta, home"><img src="mark.svg" width="68" height="50" alt=""></a>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#about" aria-current="location">About</a>
+      <a href="#work">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#research">Research</a>
+    </nav>
+    <a class="button outline" href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up-right"/></svg></a>
+    <button class="toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="icon" aria-hidden="true"><use href="icons.svg#menu"/></svg><svg class="icon" aria-hidden="true"><use href="icons.svg#x"/></svg></button>
+  </div>
+</header>
+<main>
+<section id="about" class="wrap">
+  <div class="hero">
+    <div class="intro">
+      <div class="eyebrow"><span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span> AI Engineer &amp; Researcher</div>
+      <h1>Dr. Aishwarya<br><em>Gupta.</em></h1>
+      <p class="role">Senior AI/ML &amp; GenAI Engineer</p>
+      <p class="bio">I build enterprise AI agents and multilingual speech systems, drawing on my Ph.D. research in speaker diarization.</p>
+      <div class="actions">
+        <a class="button primary" href="#work">Explore my work <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-down"/></svg></a>
+        <a class="button outline" href="Aishwarya-Gupta-Resume.pdf" download>Résumé <svg class="icon" aria-hidden="true"><use href="icons.svg#download"/></svg></a>
+      </div>
+    </div>
+    <div class="portrait">
+      <svg class="waves" viewBox="0 0 800 480" aria-hidden="true"></svg>
+      <img src="aishwarya.jpg" width="1472" height="704" alt="Dr. Aishwarya Gupta" fetchpriority="high">
+      <svg class="spark" viewBox="-40 -40 80 80" aria-hidden="true"><path d="M0-40Q2-2 35 0Q2 2 0 40Q-2 2-35 0Q-2-2 0-40"/></svg>
+      <div class="seal" aria-label="Ph.D. in Computer Science and Engineering">
+        <svg aria-hidden="true" viewBox="0 0 120 120">
+          <defs><path id="circle" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
+          <text><textPath href="#circle" textLength="288">PH.D. • COMPUTER SCIENCE &amp; ENGINEERING • </textPath></text>
+        </svg>
+        <svg class="icon" aria-hidden="true"><use href="icons.svg#graduation-cap"/></svg>
+      </div>
+    </div>
+  </div>
+  <dl class="stats">
+    <div><dt><svg class="icon" aria-hidden="true"><use href="icons.svg#briefcase-business"/></svg>Years of experience</dt><dd>5+</dd></div>
+    <div><dt><svg class="icon" aria-hidden="true"><use href="icons.svg#book-open"/></svg>Peer-reviewed papers</dt><dd>9</dd></div>
+    <div><dt><svg class="icon" aria-hidden="true"><use href="icons.svg#languages"/></svg>Languages supported</dt><dd>23</dd></div>
+    <div><dt><svg class="icon" aria-hidden="true"><use href="icons.svg#timer"/></svg>Speech-to-text latency</dt><dd>&lt;5s</dd></div>
+  </dl>
+</section>
+<section class="block" id="work">
+  <div class="wrap">
+    <div class="eyebrow">Engineering</div>
+    <h2>Selected <em>projects</em></h2>
+    <div class="projects">
+      <article>
+        <div class="category"><svg class="icon" aria-hidden="true"><use href="icons.svg#workflow"/></svg>Agentic AI</div>
+        <h3>AgentHub</h3>
+        <p>I built a framework for reusable AI agents that look up company knowledge and act on it through internal tools.</p>
+        <details>
+          <summary><span>Project details</span><svg class="icon" aria-hidden="true"><use href="icons.svg#plus"/></svg><svg class="icon" aria-hidden="true"><use href="icons.svg#minus"/></svg></summary>
+          <p>I used LangGraph to track each step in a workflow and MCP connectors to call internal APIs. A retrieval service finds relevant records using vector embeddings. A second service records model calls in Langfuse so teams can trace and evaluate answers. We delivered both services to ServiceNow.</p>
+          <p class="tech">LangGraph • MCP • RAG • Langfuse</p>
+        </details>
+      </article>
+      <article>
+        <div class="category"><svg class="icon" aria-hidden="true"><use href="icons.svg#audio-lines"/></svg>Speech AI</div>
+        <h3>Multilingual transcription</h3>
+        <p>I brought the wait for a transcript down from about 14 seconds to under 5 in tests with 100 concurrent users.</p>
+        <details>
+          <summary><span>Project details</span><svg class="icon" aria-hidden="true"><use href="icons.svg#plus"/></svg><svg class="icon" aria-hidden="true"><use href="icons.svg#minus"/></svg></summary>
+          <p>The service transcribes 22 Indian languages and English. Profiling showed that voice detection was blocking the event loop. I moved inference into dedicated threads, vectorized the audio energy check and halved the number of forward passes. I measured the time from the end of speech to the arrival of text.</p>
+          <p class="tech">FastAPI • WebSockets • Silero VAD • OpenTelemetry</p>
+        </details>
+      </article>
+      <article>
+        <div class="category"><svg class="icon" aria-hidden="true"><use href="icons.svg#messages-square"/></svg>Applied research</div>
+        <h3>Meeting intelligence</h3>
+        <p>I adapted my doctoral research to identify who spoke when in meetings with up to ten speakers.</p>
+        <details>
+          <summary><span>Project details</span><svg class="icon" aria-hidden="true"><use href="icons.svg#plus"/></svg><svg class="icon" aria-hidden="true"><use href="icons.svg#minus"/></svg></summary>
+          <p>I co-developed a service that transcribes speech and computes speaker embeddings in parallel. Clustering estimates the speaker count, then word timestamps connect each phrase to a speaker. I built the reporting layer to extract action items, open questions and talk time for each participant.</p>
+          <p class="tech">Whisper • CAM++ • LangChain • Pydantic</p>
+        </details>
+      </article>
+      <article>
+        <div class="category"><svg class="icon" aria-hidden="true"><use href="icons.svg#chart-no-axes-combined"/></svg>Machine learning</div>
+        <h3>Risk prediction</h3>
+        <p>My model flagged emerging risks 40% faster and achieved 87% precision and 76% recall.</p>
+        <details>
+          <summary><span>Project details</span><svg class="icon" aria-hidden="true"><use href="icons.svg#plus"/></svg><svg class="icon" aria-hidden="true"><use href="icons.svg#minus"/></svg></summary>
+          <p>I trained and deployed a supervised Python model to predict key risk indicators. I paired the predictions with trend charts that highlighted the factors behind each alert. Teams took 20% more preventive actions and operational losses fell by 15%.</p>
+          <p class="tech">Python • Supervised learning • Trend analysis</p>
+        </details>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="block wrap split" id="experience">
+  <div><div class="eyebrow">Background</div><h2>Experience</h2></div>
+  <div class="rows">
+    <div class="row"><div><h3>Senior AI Engineer</h3><p>Acidaes Solution Pvt Ltd</p></div><span>Jun 2025 — Present</span></div>
+    <div class="row"><div><h3>AI COE Manager</h3><p>ABESIT</p></div><span>May 2018 — May 2021</span></div>
+    <div class="row"><div><h3>Technical Role</h3><p>KCCITM</p></div><span>Apr 2017 — May 2018</span></div>
+    <details><summary>Education &amp; certifications <svg class="icon" aria-hidden="true"><use href="icons.svg#plus"/></svg><svg class="icon" aria-hidden="true"><use href="icons.svg#minus"/></svg></summary>
+      <p>Ph.D. in Computer Science &amp; Engineering, Jaypee Institute of Information Technology, Noida (2026)</p>
+      <p>M.Tech., Krishna Engineering College (2017) · B.Tech., H.R. Institute of Technology (2014)</p>
+      <p>Google Cloud — Orchestrate Multi-agent Workflows with Gemini Enterprise (2026)<br>Pendo — AI for Product Management (2025)<br>Oracle — Database SQL Certified Associate (2021)</p>
+    </details>
+  </div>
+</section>
+<section class="block" id="research">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow">9 Peer-reviewed works</div>
+      <h2>Research</h2>
+      <p>How many people are speaking, and who spoke when? My Ph.D. explored how to answer both questions from audio alone, even when voices overlap.</p>
+    </div>
+    <div>
+      <ul>      <li><a href="https://doi.org/10.1007/s10772-025-10201-4" target="_blank" rel="noopener"><div>Direct N-Cut Clustering using novel cluster estimation technique for Multi-Speaker Diarization<small>International Journal of Speech Technology · 2025</small></div><svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up-right"/></svg></a></li>
+      <li><a href="https://doi.org/10.1007/s42979-025-04468-2" target="_blank" rel="noopener"><div>A novel framework to handle overlapped speech for multiple speakers in Speaker Diarization<small>SN Computer Science · 2025</small></div><svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up-right"/></svg></a></li>
+      <li><a href="https://doi.org/10.1007/s11042-023-17017-x" target="_blank" rel="noopener"><div>Speech refinement using Bi-LSTM and improved spectral clustering in Speaker Diarization<small>Multimedia Tools and Applications · 2023</small></div><svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up-right"/></svg></a></li></ul>
+      <details>
+        <summary><span>Six more publications</span><svg class="icon" aria-hidden="true"><use href="icons.svg#plus"/></svg><svg class="icon" aria-hidden="true"><use href="icons.svg#minus"/></svg></summary>
+        <ul>      <li><div>Performance Evaluation of HOARD Framework for Podcast application for Multi-Speaker Diarization<small>IEEE INDIACom · 2025</small></div></li>
+      <li><a href="https://doi.org/10.1109/ICI53355.2022.9786928" target="_blank" rel="noopener"><div>Analysis of clustering algorithms for Speaker Diarization using LSTM<small>International Conference on Informatics · 2022</small></div><svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up-right"/></svg></a></li>
+      <li><div>Enhancing speaker diarization for audio-only systems using deep learning<small>CRC Press · Book chapter · 2022</small></div></li>
+      <li><div>Decision Procedures<small>CRC Press · Book chapter · 2021</small></div></li>
+      <li><a href="https://doi.org/10.1109/CCAA.2017.8229805" target="_blank" rel="noopener"><div>Enhancing K-means using Unsupervised Learning by Particle Swarm Optimization<small>IEEE ICCCA · 2017</small></div><svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up-right"/></svg></a></li>
+      <li><a href="https://doi.org/10.5120/ijca2016908978" target="_blank" rel="noopener"><div>Survey Paper on Encryption, Authentication and Auditing Services for better Cloud Security<small>International Journal of Computer Applications · 2016</small></div><svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up-right"/></svg></a></li></ul>
+      </details>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="block" id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h2>Get in <em>touch.</em></h2>
+    <a class="email" href="mailto:aishgupta.93@gmail.com">aishgupta.93@gmail.com <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up-right"/></svg></a>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/aishwarya-gupta1" target="_blank" rel="noopener">LinkedIn <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up-right"/></svg></a>
+      <a href="https://github.com/aishg23" target="_blank" rel="noopener">GitHub <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up-right"/></svg></a>
+      <a href="#about">Back to top <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up"/></svg></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
