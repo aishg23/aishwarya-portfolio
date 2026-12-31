@@ -17,3 +17,9 @@ From the repository root, run `python3 -m http.server 8000 --directory site` and
 ## Credits
 
 DM Sans and Newsreader are self-hosted under the SIL Open Font License. Lucide icon licensing is included in `site/lucide-LICENSE.txt`.
+
+## HOARDframework
+
+The [demo](https://dr-aishwarya-gupta.vercel.app/#hoard) validates WAV and MP3 in the browser. The form sends 16 kHz mono PCM and the destination address to a same-origin Vercel function. A separate private worker handles inference and Gmail delivery. The static server above only previews the interface. Run `npm ci` and `npm test` for API tests.
+
+Production uses a private Blob store, Vercel Runtime Cache and the environment variable `HOARD_WORKER_SHA256`. Keep the worker credential, Gmail client, model and user files outside this project. A worker heartbeat opens the single upload slot. Audio is removed after acknowledgement and expires automatically after one day. Rate limits are best effort.

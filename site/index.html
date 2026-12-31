@@ -12,7 +12,9 @@
   <link rel="icon" href="mark.svg">
   <link rel="preload" href="fonts/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="hoard.css">
   <script src="main.js" defer></script>
+  <script src="hoard.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#about">Skip to content</a>
@@ -22,6 +24,7 @@
     <nav id="nav" aria-label="Main navigation">
       <a href="#about" aria-current="location">About</a>
       <a href="#work">Projects</a>
+      <a href="#hoard">Try HOARD</a>
       <a href="#experience">Experience</a>
       <a href="#research">Research</a>
     </nav>
@@ -109,6 +112,33 @@
       </article>
     </div>
   </div>
+</section>
+<section class="block wrap" id="hoard" aria-labelledby="hoard-title">
+  <div>
+    <div class="eyebrow">Interactive research demo</div>
+    <h2 id="hoard-title">HOARD<em>framework</em></h2>
+    <p>Who spoke when? Try Aishwarya’s speaker diarization framework on a short conversation. You’ll receive an RTTM file by email with each speaker’s label, start time and speaking duration.</p>
+    <div class="turns" role="img" aria-label="Example of two speakers taking turns, with a brief overlap">
+      <div>Speaker 1 <span></span></div>
+      <div>Speaker 2 <span></span></div>
+      <small>Example timeline · 20 seconds</small>
+    </div>
+  </div>
+  <form id="hoard-form">
+    <label class="choose">
+      <input id="clip" type="file" accept=".wav,.mp3,audio/wav,audio/mpeg" required aria-describedby="clip-hint hoard-status">
+      <strong id="clip-name">Choose a recording</strong>
+      <span id="clip-hint">WAV or MP3 · Under 60 seconds</span>
+      <canvas width="720" height="64" aria-hidden="true" hidden></canvas>
+    </label>
+    <label for="destination">Email for your RTTM file</label>
+    <input type="email" id="destination" maxlength="254" placeholder="you@example.com" required autocomplete="email">
+    <label class="permission"><input type="checkbox" required id="permission">I have permission to share this recording for processing.</label>
+    <button class="button primary" disabled>Email my RTTM <svg class="icon" aria-hidden="true"><use href="icons.svg#arrow-up-right"/></svg></button>
+    <p role="status" aria-live="polite" id="hoard-status"></p>
+    <small>WAV is recommended. Audio and email are queued privately and removed from the queue after sending. Unfinished requests expire after 24 hours. Gmail retains the sent email.</small>
+    <noscript>Enable JavaScript to check your audio and request a result.</noscript>
+  </form>
 </section>
 <section class="block wrap split" id="experience">
   <div><div class="eyebrow">Background</div><h2>Experience</h2></div>
